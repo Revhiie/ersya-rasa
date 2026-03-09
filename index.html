@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ersya Rasa · Bawang Goreng Premium</title>
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #fef9e7;
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.5;
+      color: #2e241f;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+      width: 100%;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #b67e4b;
+      color: white;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 40px;
+      text-transform: uppercase;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #c29242;
+      border: none;
+      color: white;
+      font-weight: 600;
+      padding: 12px 32px;
+      border-radius: 60px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.25s;
+      box-shadow: 0 8px 18px rgba(194, 146, 66, 0.2);
+      text-decoration: none;
+      border: 1px solid #d9a755;
+    }
+
+    .btn:hover {
+      background: #a87837;
+      transform: scale(1.02);
+    }
+
+    .btn-wa:hover {
+      background: #1da859;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #c29242;
+      color: #c29242;
+      box-shadow: none;
+    }
+
+    .btn-outline:hover {
+      background: #c29242;
+      color: white;
+    }
+
+    h2 {
+      font-size: 2.1rem;
+      margin-bottom: 20px;
+      color: #3f2b18;
+    }
+
+    h2 i {
+      color: #c29242;
+      margin-right: 6px;
+    }
+
+    /* Hero Section dengan Foto */
+    .hero {
+      padding: 36px 0 20px;
+    }
+
+    .hero-grid {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .hero-content {
+      flex: 1 1 380px;
+    }
+
+    .hero-badge {
+      background: #c29242;
+      padding: 6px 18px;
+      border-radius: 40px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: white;
+      display: inline-block;
+      margin-bottom: 24px;
+    }
+
+    .hero-content h1 {
+      font-size: 3.5rem;
+      font-weight: 800;
+      color: #2a1f14;
+      line-height: 1.1;
+      margin-bottom: 12px;
+      /* CSS Gradient Text */
+      background: linear-gradient(135deg, #2a1f14 0%, #b67e4b 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-content h1 span {
+      color: #b67e4b;
+      display: block;
+      font-size: 2rem;
+      font-weight: 500;
+      -webkit-text-fill-color: #b67e4b;
+      /* Reset for span */
+    }
+
+    .hero-image {
+      flex: 1 1 360px;
+      background: #fceedc;
+      border-radius: 60px 60px 60px 20px;
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 25px 25px 40px -20px rgba(110, 70, 30, 0.3);
+      border: 2px solid #ebd3b0;
+    }
+
+    /* ===== AREA FOTO PRODUK ===== */
+    .product-photo {
+      width: 100%;
+      max-width: 320px;
+      height: auto;
+      border-radius: 30px;
+      box-shadow: 0 15px 25px -8px rgba(94, 67, 33, 0.3);
+      border: 4px solid white;
+      margin-bottom: 15px;
+      transition: transform 0.3s;
+    }
+
+    .product-photo:hover {
+      transform: scale(1.02);
+    }
+
+    .product-label {
+      background: white;
+      padding: 12px 20px;
+      border-radius: 80px;
+      font-weight: 700;
+      color: #4f341a;
+      display: inline-block;
+      margin-top: 12px;
+      border: 2px dashed #c29242;
+    }
+
+    /* Gallery Foto Produk */
+    .photo-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 24px;
+      margin: 40px 0;
+    }
+
+    .gallery-item {
+      background: #fff6e8;
+      border-radius: 30px;
+      padding: 20px;
+      text-align: center;
+      border: 2px solid #ecd9bc;
+    }
+
+    .gallery-img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 24px;
+      border: 3px solid white;
+      box-shadow: 0 8px 16px rgba(148, 103, 48, 0.15);
+    }
+
+    .gallery-caption {
+      margin-top: 12px;
+      font-weight: 600;
+      color: #785f41;
+    }
+
+    /* Video Section Styles */
+    .video-showcase {
+      margin: 60px 0;
+      text-align: center;
+    }
+
+    .video-container {
+      position: relative;
+      max-width: 800px;
+      margin: 30px auto;
+      border-radius: 40px;
+      overflow: hidden;
+      box-shadow: 0 30px 60px -12px rgba(94, 67, 33, 0.3);
+      border: 8px solid white;
+      background: #000;
+      aspect-ratio: 16 / 9;
+    }
+
+    .video-container video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .video-badge {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background: rgba(194, 146, 66, 0.9);
+      color: white;
+      padding: 6px 16px;
+      border-radius: 40px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      z-index: 10;
+      backdrop-filter: blur(4px);
+    }
+
+    /* Info Panel */
+    .info-panel {
+      background: #fcf7ed;
+      border-radius: 40px;
+      padding: 28px 30px;
+      margin: 30px 0;
+      border: 2px solid #ebd7bb;
+      box-shadow: 0 8px 0 #ccaa7b;
+    }
+
+    /* Keunggulan Grid */
+    .unggulan-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+      margin: 40px 0;
+    }
+
+    .unggah-card {
+      background: white;
+      border-radius: 30px;
+      padding: 28px 18px;
+      text-align: center;
+      border: 1px solid #eddaba;
+    }
+
+    /* Review Section */
+    .review-section {
+      background: #fffcf2;
+      border-radius: 48px;
+      padding: 40px;
+      margin: 50px 0;
+      border: 2px solid #eedbc5;
+    }
+
+    .review-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+      margin-top: 30px;
+    }
+
+    .review-card {
+      background: white;
+      border-radius: 28px;
+      padding: 24px;
+    }
+
+    /* Seller Strip */
+    .seller-strip {
+      background: #f5e2cb;
+      border-radius: 100px 100px 30px 30px;
+      padding: 28px 32px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      margin: 40px 0;
+    }
+
+    .exp-halal {
+      display: flex;
+      gap: 32px;
+      background: #fff4e3;
+      padding: 14px 30px;
+      border-radius: 60px;
+      border: 1px solid #dbb486;
+      margin: 20px 0;
+    }
+
+    .footer-note {
+      text-align: center;
+      padding: 24px 0 32px;
+      color: #6b4d31;
+    }
+
+    /* Packaging Options Section */
+    .packaging-section {
+      padding: 60px 0;
+      text-align: center;
+    }
+
+    .packaging-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .packaging-card {
+      background: white;
+      border-radius: 32px;
+      padding: 30px 20px;
+      border: 2px solid #ecd9bc;
+      transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .packaging-card:hover {
+      transform: translateY(-10px);
+      border-color: #c29242;
+      box-shadow: 0 20px 40px rgba(194, 146, 66, 0.15);
+    }
+
+    .packaging-card.popular {
+      border-color: #c29242;
+      box-shadow: 0 10px 30px rgba(194, 146, 66, 0.1);
+    }
+
+    .packaging-card.popular::before {
+      content: 'BEST SELLER';
+      position: absolute;
+      top: 0;
+      right: 0;
+      background: #c29242;
+      color: white;
+      font-size: 0.65rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 0 0 0 16px;
+    }
+
+    .pkg-icon {
+      font-size: 2.5rem;
+      color: #b67e4b;
+      margin-bottom: 8px;
+    }
+
+    .pkg-weight {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: #2a1f14;
+    }
+
+    .pkg-label {
+      background: #fceedc;
+      color: #8c6239;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .btn-pkg {
+      margin-top: 10px;
+      width: 100%;
+      padding: 10px;
+      font-size: 0.9rem;
+    }
+
+    /* Floating WhatsApp */
+    .floating-wa {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      z-index: 1000;
+      animation: pulse-green 2s infinite;
+      border-radius: 50px;
+    }
+
+    @keyframes pulse-green {
+      0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+      }
+
+      70% {
+        transform: scale(1.05);
+        box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+      }
+
+      100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+      }
+    }
+
+    .btn-pulse {
+      animation: pulse-gold 2s infinite;
+    }
+
+    @keyframes pulse-gold {
+      0% {
+        box-shadow: 0 0 0 0 rgba(194, 146, 66, 0.4);
+      }
+
+      70% {
+        box-shadow: 0 0 0 15px rgba(194, 146, 66, 0);
+      }
+
+      100% {
+        box-shadow: 0 0 0 0 rgba(194, 146, 66, 0);
+      }
+    }
+
+    .packaging-section {
+      background: linear-gradient(to bottom, transparent, #fff5e6, transparent);
+      margin: 40px -24px;
+      padding: 60px 24px;
+    }
+
+    /* Mobile Responsive Adjustments */
+    @media (max-width: 768px) {
+      .hero-content {
+        text-align: center;
+        flex: 1 1 100%;
+      }
+
+      .hero-content h1 {
+        font-size: 2.2rem;
+        text-align: center;
+      }
+
+      .hero-content h1 span {
+        font-size: 1.4rem;
+      }
+
+      .hero-grid {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+      }
+
+      .hero-desc {
+        border-left: none;
+        border-top: 4px solid #d9b382;
+        padding-left: 0;
+        padding-top: 15px;
+      }
+
+      .hero-content div[style*="display: flex"] {
+        justify-content: center !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 12px !important;
+      }
+
+      .btn {
+        width: 100%;
+        justify-content: center;
+      }
+
+      h2 {
+        font-size: 1.8rem;
+        text-align: center;
+      }
+
+      .container {
+        padding: 0 16px;
+        overflow-x: hidden;
+      }
+
+      .hero-image {
+        width: 100%;
+        border-radius: 40px;
+        padding: 20px;
+      }
+
+      .photo-gallery,
+      .packaging-grid,
+      .unggulan-grid,
+      .review-grid {
+        grid-template-columns: 1fr !important;
+      }
+
+      .modal-content {
+        padding: 24px 16px;
+        border-radius: 30px;
+        max-width: 95%;
+        margin: 0 auto;
+        max-height: 85vh;
+        overflow-y: auto;
+      }
+
+      .seller-strip {
+        border-radius: 40px;
+        padding: 20px;
+        text-align: center;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .seller-strip>div {
+        justify-content: center;
+        width: 100%;
+      }
+
+      .exp-halal {
+        flex-direction: column;
+        gap: 12px;
+        padding: 20px;
+        border-radius: 24px;
+        align-items: center;
+      }
+
+      .floating-wa {
+        bottom: 20px;
+        right: 20px;
+        padding: 12px 20px;
+        font-size: 0.9rem;
+      }
+
+      .video-container {
+        border-width: 4px;
+        border-radius: 24px;
+      }
+
+      .gallery-item {
+        max-width: 100%;
+      }
+    }
+
+    /* Modal Styles */
+    .modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(42, 31, 20, 0.6);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 2000;
+      padding: 20px;
+    }
+
+    .modal-content {
+      background: #fef9e7;
+      max-width: 500px;
+      width: 100%;
+      border-radius: 40px;
+      padding: 40px;
+      position: relative;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+      border: 2px solid #ebd7bb;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: #fceedc;
+      border: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: #7a5f43;
+      transition: 0.25s;
+    }
+
+    .modal-close:hover {
+      background: #c29242;
+      color: white;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #3f2b18;
+    }
+
+    .form-input {
+      width: 100%;
+      padding: 12px 20px;
+      border-radius: 12px;
+      border: 2px solid #ecd9bc;
+      background: white;
+      font-family: inherit;
+      font-size: 1rem;
+      transition: 0.25s;
+    }
+
+    .form-input:focus {
+      outline: none;
+      border-color: #c29242;
+      box-shadow: 0 0 0 4px rgba(194, 146, 66, 0.1);
+    }
+
+    .modal-header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .modal-header h3 {
+      font-size: 1.8rem;
+      color: #2a1f14;
+      margin-bottom: 8px;
+    }
+
+    .modal-header p {
+      color: #7a5f43;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <!-- ===== HERO SECTION DENGAN FOTO PRODUK ===== -->
+    <div class="hero">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge"><i class="fas fa-crown"></i> PREMIUM · ERSYA RASA</div>
+          <h1>Bawang Goreng <span>Renyah Sempurna</span></h1>
+          <div class="tagline" style="font-size:1.5rem; color:#7a5f43; margin-bottom:24px;">
+            <i class="fas fa-star"></i> Citarasa Otentik
+          </div>
+          <div class="hero-desc" style="border-left:4px solid #d9b382; padding-left:20px;">
+            100% bawang merah segar berkualitas tinggi, digoreng tradisional hingga renyah gurih maksimal.
+          </div>
+          <div style="display: flex; gap: 16px; flex-wrap: wrap; margin: 32px 0;">
+            <a href="javascript:void(0)" onclick="openOrderModal('Bawang Goreng Premium')"
+              class="btn btn-wa btn-pulse"><i class="fab fa-whatsapp"></i> Pesan via WhatsApp</a>
+            <a href="#produk" class="btn btn-outline"><i class="fas fa-archive"></i> Lihat Kemasan</a>
+          </div>
+        </div>
+
+        <!-- FOTO PRODUK UTAMA (ganti dengan file foto Anda) -->
+        <div class="hero-image">
+          <!-- ===== SILAKAN GANTI 'foto-produk-utama.jpg' DENGAN NAMA FILE FOTO ANDA ===== -->
+          <img src="aistudio-20260308-044011-1.png" alt="Bawang Goreng Ersya Rasa" class="product-photo"
+            onerror="this.src='https://via.placeholder.com/400x400?text=Bawang+Goreng+Premium'">
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== GALLERY FOTO PRODUK (3 foto) ===== -->
+    <h2 style="margin-top:30px;"><i class="fas fa-images"></i> Galeri Produk</h2>
+    <div class="photo-gallery">
+      <!-- Foto 1 - Ganti dengan file Anda -->
+      <div class="gallery-item">
+        <img src="aistudio-20260308-043015-1.png" alt="Bawang Goreng kemasan depan" class="gallery-img"
+          onerror="this.src='https://via.placeholder.com/300x200?text=Kemasan+Depan'">
+        <div class="gallery-caption">Kemasan premium 200gr</div>
+      </div>
+      <!-- Foto 2 - Ganti dengan file Anda -->
+      <div class="gallery-item">
+        <img src="aistudio-20260308-052845-2.png" alt="Tekstur bawang renyah" class="gallery-img"
+          onerror="this.src='https://via.placeholder.com/300x200?text=Renyah+&+Gurih'">
+        <div class="gallery-caption">Tekstur renyah & gurih</div>
+      </div>
+      <!-- Foto 3 - Ganti dengan file Anda -->
+      <div class="gallery-item">
+        <img src="aistudio-20260308-043657-3.png" alt="Bawang sebagai taburan" class="gallery-img"
+          onerror="this.src='https://via.placeholder.com/300x200?text=Taburan+Masakan'">
+        <div class="gallery-caption">Penyedap alami masakan</div>
+      </div>
+    </div>
+
+    <!-- ===== VIDEO SHOWCASE ===== -->
+    <div class="video-showcase">
+      <div class="badge">Video Produk</div>
+      <h2><i class="fas fa-play-circle"></i> Lihat Kerenyahannya</h2>
+      <div class="video-container">
+        <div class="video-badge"><i class="fas fa-video"></i> VIDEO ASLI</div>
+        <video controls poster="aistudio-20260308-044011-1.png">
+          <source src="video-produk.mp4" type="video/mp4">
+          Browser Anda tidak mendukung video HTML5. Silakan ganti src dengan file video Anda.
+        </video>
+      </div>
+    </div>
+
+    <!-- Info komposisi & penyimpanan (tetap sama) -->
+    <div class="info-panel">
+      <div class="info-row" style="display:flex; flex-wrap:wrap; gap:40px;">
+        <div class="info-col" style="flex:1;">
+          <h4><i class="fas fa-clipboard-list"></i> KOMPOSISI</h4>
+          <ul style="list-style:none;">
+            <li><i class="fas fa-check"></i> Bawang merah segar</li>
+            <li><i class="fas fa-check"></i> Minyak goreng sawit</li>
+            <li><i class="fas fa-check"></i> Garam alami</li>
+          </ul>
+        </div>
+        <div class="info-col" style="flex:1;">
+          <h4><i class="fas fa-temperature-low"></i> PENYIMPANAN</h4>
+          <ul style="list-style:none;">
+            <li><i class="fas fa-sun"></i> Hindari sinar matahari langsung</li>
+            <li><i class="fas fa-thermometer-half"></i> Suhu ruang sejuk</li>
+          </ul>
+        </div>
+        <div class="info-col" style="flex:1;">
+          <h4><i class="fas fa-certificate"></i> SELLER</h4>
+          <ul style="list-style:none;">
+            <li><i class="fas fa-store"></i> Renyah Sempurna</li>
+            <li><i class="fas fa-leaf"></i> Citarasa Otentik</li>
+            <li><i class="fas fa-globe"></i> ERSYA RASA</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Keunggulan (tetap) -->
+    <h2><i class="fas fa-medal"></i> Keunggulan & Manfaat</h2>
+    <div class="unggulan-grid">
+      <div class="unggah-card"><i class="fas fa-search"></i>
+        <h3>BAHAN PILIHAN</h3>
+        <p>100% Bawang Merah Segar</p>
+      </div>
+      <div class="unggah-card"><i class="fas fa-wind"></i>
+        <h3>TEKSTUR SEMPURNA</h3>
+        <p>Renyah & Gurih Maksimal</p>
+      </div>
+      <div class="unggah-card"><i class="fas fa-mortar-pestle"></i>
+        <h3>PENYEDAP ALAMI</h3>
+        <p>Tingkatkan Aroma Masakan</p>
+      </div>
+      <div class="unggah-card"><i class="fas fa-hand-sparkles"></i>
+        <h3>HIGIENIS</h3>
+        <p>Standar Kualitas Ekspor</p>
+      </div>
+    </div>
+
+    <!-- ===== SECTION PILIHAN KEMASAN (REPLACING CLAIM BOX) ===== -->
+    <div class="packaging-section" id="produk">
+      <div class="badge">Varian Ukuran</div>
+      <h2><i class="fas fa-boxes-packing"></i> Pilih Kemasan Favoritmu</h2>
+      <p style="color:#7a5f43; max-width:600px; margin: 0 auto;">Tersedia berbagai pilihan ukuran untuk kebutuhan
+        cemilan harian hingga stok dapur keluarga.</p>
+
+      <div class="packaging-grid">
+        <!-- 100gr -->
+        <div class="packaging-card">
+          <div class="pkg-icon"><i class="fas fa-box-archive"></i></div>
+          <div class="pkg-weight">100<small>gr</small></div>
+          <div class="pkg-label">Toples Mini</div>
+          <a href="javascript:void(0)" onclick="openOrderModal('Toples 100gr')" class="btn btn-wa btn-pkg"><i
+              class="fab fa-whatsapp"></i> Pilih Ini</a>
+        </div>
+
+        <!-- 200gr -->
+        <div class="packaging-card popular">
+          <div class="pkg-icon"><i class="fas fa-box-archive"></i></div>
+          <div class="pkg-weight">200<small>gr</small></div>
+          <div class="pkg-label">Toples Sedang</div>
+          <a href="javascript:void(0)" onclick="openOrderModal('Toples 200gr')" class="btn btn-wa btn-pkg"><i
+              class="fab fa-whatsapp"></i> Pilih Ini</a>
+        </div>
+
+        <!-- 300gr -->
+        <div class="packaging-card">
+          <div class="pkg-icon"><i class="fas fa-box-archive"></i></div>
+          <div class="pkg-weight">300<small>gr</small></div>
+          <div class="pkg-label">Toples Standar</div>
+          <a href="javascript:void(0)" onclick="openOrderModal('Toples 300gr')" class="btn btn-wa btn-pkg"><i
+              class="fab fa-whatsapp"></i> Pilih Ini</a>
+        </div>
+
+        <!-- 400gr -->
+        <div class="packaging-card popular">
+          <div class="pkg-icon"><i class="fas fa-box-archive"></i></div>
+          <div class="pkg-weight">400<small>gr</small></div>
+          <div class="pkg-label">Toples Besar</div>
+          <a href="javascript:void(0)" onclick="openOrderModal('Toples 400gr')" class="btn btn-wa btn-pkg"><i
+              class="fab fa-whatsapp"></i> Pilih Ini</a>
+        </div>
+
+        <!-- 500gr -->
+        <div class="packaging-card popular">
+          <div class="pkg-icon"><i class="fas fa-box-archive"></i></div>
+          <div class="pkg-weight">500<small>gr</small></div>
+          <div class="pkg-label">Toples Besar</div>
+          <a href="javascript:void(0)" onclick="openOrderModal('Toples 500gr')" class="btn btn-wa btn-pkg"><i
+              class="fab fa-whatsapp"></i> Pilih Ini</a>
+        </div>
+
+        <!-- 1000gr -->
+        <div class="packaging-card">
+          <div class="pkg-icon"><i class="fas fa-box-archive"></i></div>
+          <div class="pkg-weight">1<small>kg</small></div>
+          <div class="pkg-label">Toples Jumbo</div>
+          <a href="javascript:void(0)" onclick="openOrderModal('Toples 1kg')" class="btn btn-wa btn-pkg"><i
+              class="fab fa-whatsapp"></i> Pilih Ini</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Review Section dengan Foto Pengguna (opsional) -->
+    <div class="review-section">
+      <h2 style="margin-bottom:20px;"><i class="fas fa-star"></i> Ulasan Pembeli</h2>
+      <div class="review-grid">
+        <div class="review-card">
+          <div style="display:flex; align-items:center; gap:12px; margin-bottom:14px;">
+            <img src="https://via.placeholder.com/46x46/daa66b/ffffff?text=Ibu" style="border-radius:100px;">
+            <div>
+              <h4>Ibu Sari</h4>
+              <div><i class="fas fa-star" style="color:#f5b342;"></i><i class="fas fa-star"
+                  style="color:#f5b342;"></i><i class="fas fa-star" style="color:#f5b342;"></i><i class="fas fa-star"
+                  style="color:#f5b342;"></i><i class="fas fa-star" style="color:#f5b342;"></i></div>
+            </div>
+          </div>
+          <p>"Renyah banget, sesuai foto yang dilihat. Pengiriman cepat!"</p>
+        </div>
+        <div class="review-card">
+          <div style="display:flex; align-items:center; gap:12px; margin-bottom:14px;">
+            <img src="https://via.placeholder.com/46x46/c29242/ffffff?text=Dedi" style="border-radius:100px;">
+            <div>
+              <h4>Kang Dedi</h4>
+              <div><i class="fas fa-star" style="color:#f5b342;"></i><i class="fas fa-star"
+                  style="color:#f5b342;"></i><i class="fas fa-star" style="color:#f5b342;"></i><i class="fas fa-star"
+                  style="color:#f5b342;"></i><i class="fas fa-star-half-alt" style="color:#f5b342;"></i></div>
+            </div>
+          </div>
+          <p>"Sama persis dengan foto produk, recommended!"</p>
+        </div>
+        <div class="review-card">
+          <div style="display:flex; align-items:center; gap:12px; margin-bottom:14px;">
+            <img src="https://via.placeholder.com/46x46/b48b54/ffffff?text=Rara" style="border-radius:100px;">
+            <div>
+              <h4>Mama Rara</h4>
+              <div><i class="fas fa-star" style="color:#f5b342;"></i><i class="fas fa-star"
+                  style="color:#f5b342;"></i><i class="fas fa-star" style="color:#f5b342;"></i><i class="fas fa-star"
+                  style="color:#f5b342;"></i><i class="fas fa-star" style="color:#f5b342;"></i></div>
+            </div>
+          </div>
+          <p>"Sudah 3x beli, kualitas konsisten. Fotonya sesuai asli. Recommended!"</p>
+        </div>
+        <div class="review-card">
+          <div style="display:flex; align-items:center; gap:12px; margin-bottom:14px;">
+            <img src="https://via.placeholder.com/46x46/4a90e2/ffffff?text=Budi" style="border-radius:100px;">
+            <div>
+              <h4>Pak Budi</h4>
+              <div><i class="fas fa-star" style="color:#f5b342;"></i><i class="fas fa-star"
+                  style="color:#f5b342;"></i><i class="fas fa-star" style="color:#f5b342;"></i><i class="fas fa-star"
+                  style="color:#f5b342;"></i><i class="fas fa-star" style="color:#f5b342;"></i></div>
+            </div>
+          </div>
+          <p>"Bawangnya nggak berminyak, pas banget buat taburan nasi uduk. Toplesnya juga rapat."</p>
+        </div>
+        <div class="review-card">
+          <div style="display:flex; align-items:center; gap:12px; margin-bottom:14px;">
+            <img src="https://via.placeholder.com/46x46/e91e63/ffffff?text=Nia" style="border-radius:100px;">
+            <div>
+              <h4>Kak Nia</h4>
+              <div><i class="fas fa-star" style="color:#f5b342;"></i><i class="fas fa-star"
+                  style="color:#f5b342;"></i><i class="fas fa-star" style="color:#f5b342;"></i><i class="fas fa-star"
+                  style="color:#f5b342;"></i><i class="fas fa-star" style="color:#f5b342;"></i></div>
+            </div>
+          </div>
+          <p>"Anak-anak suka banget, digadoin terus. Bakal jadi langganan tetap ini mah."</p>
+        </div>
+        <div class="review-card">
+          <div style="display:flex; align-items:center; gap:12px; margin-bottom:14px;">
+            <img src="https://via.placeholder.com/46x46/8bc34a/ffffff?text=Gibran" style="border-radius:100px;">
+            <div>
+              <h4>Om Gibran</h4>
+              <div><i class="fas fa-star" style="color:#f5b342;"></i><i class="fas fa-star"
+                  style="color:#f5b342;"></i><i class="fas fa-star" style="color:#f5b342;"></i><i class="fas fa-star"
+                  style="color:#f5b342;"></i><i class="fas fa-star-half-alt" style="color:#f5b342;"></i></div>
+            </div>
+          </div>
+          <p>"Cepat sampai dan packing aman. Rasa bintang 5, harga kaki lima. Mantap!"</p>
+        </div>
+        <!-- Hidden Reviews for 'See More' effect -->
+        <div class="review-card extra-review" style="display:none;">
+          <div style="display:flex; align-items:center; gap:12px; margin-bottom:14px;">
+            <img src="https://via.placeholder.com/46x46/9c27b0/ffffff?text=Eka" style="border-radius:100px;">
+            <div>
+              <h4>Teh Eka</h4>
+              <div><i class="fas fa-star" style="color:#f5b342;"></i><i class="fas fa-star"
+                  style="color:#f5b342;"></i><i class="fas fa-star" style="color:#f5b342;"></i><i class="fas fa-star"
+                  style="color:#f5b342;"></i><i class="fas fa-star" style="color:#f5b342;"></i></div>
+            </div>
+          </div>
+          <p>"Bawangnya wangi banget pas dibuka toplesnya. Gak nyesel beli banyak buat stok."</p>
+        </div>
+        <div class="review-card extra-review" style="display:none;">
+          <div style="display:flex; align-items:center; gap:12px; margin-bottom:14px;">
+            <img src="https://via.placeholder.com/46x46/ff9800/ffffff?text=Hadi" style="border-radius:100px;">
+            <div>
+              <h4>Pak Hadi</h4>
+              <div><i class="fas fa-star" style="color:#f5b342;"></i><i class="fas fa-star"
+                  style="color:#f5b342;"></i><i class="fas fa-star" style="color:#f5b342;"></i><i class="fas fa-star"
+                  style="color:#f5b342;"></i><i class="fas fa-star" style="color:#f5b342;"></i></div>
+            </div>
+          </div>
+          <p>"Langganan tetap kantor ini mah. Tiap makan siang pasti nyari bawang Ersya."</p>
+        </div>
+        <div class="review-card extra-review" style="display:none;">
+          <div style="display:flex; align-items:center; gap:12px; margin-bottom:14px;">
+            <img src="https://via.placeholder.com/46x46/00bcd4/ffffff?text=Lia" style="border-radius:100px;">
+            <div>
+              <h4>Mbak Lia</h4>
+              <div><i class="fas fa-star" style="color:#f5b342;"></i><i class="fas fa-star"
+                  style="color:#f5b342;"></i><i class="fas fa-star" style="color:#f5b342;"></i><i class="fas fa-star"
+                  style="color:#f5b342;"></i><i class="fas fa-star" style="color:#f5b342;"></i></div>
+            </div>
+          </div>
+          <p>"Toplesnya cantik, cocok buat hadiah ke mertua. Isinya juga penuh gak pelit."</p>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top:30px;">
+        <button id="showMoreReviews" class="btn btn-outline" onclick="toggleReviews()" style="margin-bottom: 20px;">
+          <i class="fas fa-chevron-down"></i> Lihat Selengkapnya (18+ ulasan lainnya)
+        </button>
+        <br>
+        <a href="javascript:void(0)" onclick="openOrderModal('Bawang Goreng Premium')" class="btn btn-wa"><i
+            class="fab fa-whatsapp"></i> Tanya via WhatsApp</a>
+      </div>
+    </div>
+
+    <!-- Seller Strip -->
+    <div class="seller-strip">
+      <div>
+        <h4 style="font-size:2rem;">ERSYA RASA <small style="display:block; font-size:1.1rem;">DIPRODUKSI OLEH</small>
+        </h4>
+        <div style="display:flex; gap:18px; margin-top:12px;">
+          <span style="background:#cfa45b; padding:4px 16px; border-radius:40px; color:white;">Renyah Sempurna</span>
+          <span style="background:#cfa45b; padding:4px 16px; border-radius:40px; color:white;">Citarasa Otentik</span>
+        </div>
+      </div>
+      <div style="font-size:1.5rem; color:#a57643;"><i class="fas fa-quote-right"></i> Renyah gurih, bumbu dapur legit
+      </div>
+    </div>
+
+    <!-- Info Penyimpanan -->
+    <div
+      style="background:#f5e0c4; border-radius:32px; padding:28px; margin:30px 0; display:flex; flex-wrap:wrap; gap:20px; align-items:center; justify-content:center;">
+      <i class="fas fa-box-open" style="font-size:2.5rem; color:#8f632f;"></i>
+      <span><strong>Simpan di suhu ruang, hindari sinar matahari langsung</strong></span>
+    </div>
+
+    <!-- HALAL & BPOM -->
+    <div class="exp-halal">
+      <span><i class="fas fa-certificate" style="color:#198754;"></i> HALAL</span>
+      <span><i class="fas fa-calendar-week"></i> Exp. Date: 18 bulan</span>
+      <span><i class="fas fa-barcode"></i> BPOM RI MD 123456789</span>
+    </div>
+
+
+    <!-- Footer dengan foto kecil (opsional) -->
+    <div class="footer-note">
+      <img src="foto-produk-1.jpg" alt="bawang goreng"
+        style="width:60px; height:60px; border-radius:30px; margin-bottom:15px;" onerror="this.style.display='none'">
+      <p><i class="fas fa-copyright"></i> Ersya Rasa — Bawang Goreng Premium<br>
+        Foto produk asli, tanpa rekayasa.</p>
+      <a href="javascript:void(0)" onclick="openOrderModal('Bawang Goreng Premium')" class="btn btn-wa"
+        style="margin-top:15px;"><i class="fab fa-whatsapp"></i> Chat sekarang</a>
+    </div>
+  </div>
+  <!-- Floating WhatsApp Button -->
+  <a href="javascript:void(0)" onclick="openOrderModal('Bawang Goreng Premium')" class="btn btn-wa floating-wa">
+    <i class="fab fa-whatsapp" style="font-size: 1.5rem;"></i> Chat CS
+  </a>
+  <!-- Order Modal -->
+  <div class="modal-overlay" id="orderModal">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeOrderModal()"><i class="fas fa-times"></i></button>
+      <div class="modal-header">
+        <h3>Formulir Orderan</h3>
+        <p>Silakan isi detail pengiriman di bawah ini</p>
+      </div>
+      <form id="orderForm" onsubmit="sendWhatsApp(event)">
+        <div class="form-group">
+          <label class="form-label" for="nama">Nama Lengkap</label>
+          <input type="text" id="nama" class="form-input" placeholder="Masukkan nama Anda" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="alamat">Alamat Lengkap</label>
+          <input type="text" id="alamat" class="form-input" placeholder="Jalan, No Rumah, RT/RW" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="kota">Kota / Kecamatan</label>
+          <input type="text" id="kota" class="form-input" placeholder="Kota atau Kecamatan" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="jumlah">Jumlah Orderan</label>
+          <input type="number" id="jumlah" class="form-input" value="1" min="1" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="varian">Varian Kemasan (Toples)</label>
+          <select id="varian" class="form-input" required>
+            <option value="" disabled selected>Pilih varian kemasan</option>
+            <option value="Toples 100gr">Toples 100gr</option>
+            <option value="Toples 200gr">Toples 200gr</option>
+            <option value="Toples 300gr">Toples 300gr</option>
+            <option value="Toples 400gr">Toples 400gr</option>
+            <option value="Toples 500gr">Toples 500gr</option>
+            <option value="Toples 1kg">Toples 1kg</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="pembayaran">Metode Pembayaran</label>
+          <select id="pembayaran" class="form-input" required>
+            <option value="" disabled selected>Pilih metode bayar</option>
+            <option value="Transfer Bank BCA">Transfer Bank (BCA)</option>
+            <option value="QRIS / E-Wallet">QRIS / E-Wallet (Dana, OVO, dll)</option>
+          </select>
+        </div>
+        <input type="hidden" id="orderItem">
+        <button type="submit" class="btn btn-wa" style="width: 100%; justify-content: center; padding: 16px;">
+          <i class="fab fa-whatsapp"></i> Kirim ke WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function openOrderModal(item) {
+      // Pre-select variant if it exists in dropdown
+      const varianSelect = document.getElementById('varian');
+      if (item && item.includes('Toples')) {
+        varianSelect.value = item;
+      } else {
+        varianSelect.selectedIndex = 0;
+      }
+      document.getElementById('orderModal').style.display = 'flex';
+      document.body.style.overflow = 'hidden'; // Prevent scroll
+    }
+
+    function closeOrderModal() {
+      document.getElementById('orderModal').style.display = 'none';
+      document.body.style.overflow = ''; // Restore scroll
+    }
+
+    // Close on click outside
+    window.onclick = function (event) {
+      const modal = document.getElementById('orderModal');
+      if (event.target == modal) {
+        closeOrderModal();
+      }
+    }
+
+    function sendWhatsApp(event) {
+      event.preventDefault();
+
+      const nama = document.getElementById('nama').value;
+      const alamat = document.getElementById('alamat').value;
+      const kota = document.getElementById('kota').value;
+      const jumlah = document.getElementById('jumlah').value;
+      const orderItem = document.getElementById('orderItem').value;
+      const pembayaran = document.getElementById('pembayaran').value;
+      const varian = document.getElementById('varian').value;
+
+      const phoneNumber = '6282117746909';
+
+      let paymentDetails = '';
+      if (pembayaran === 'Transfer Bank BCA') {
+        paymentDetails = `---
+*INFO PEMBAYARAN:*
+Bank: BCA
+No Rek: 1234 5678 90
+a.n.: ERSYA RASA`;
+      } else {
+        paymentDetails = `---
+*INFO PEMBAYARAN:*
+Metode: QRIS / E-Wallet
+(Silakan minta kode QRIS kepada admin)`;
+      }
+
+      const message = `Halo Ersya Rasa,
+Saya mau order: *Bawang Goreng Premium*
+Kemasan: *${varian}*
+Nama: ${nama}
+Alamat: ${alamat}
+Kota/Kec: ${kota}
+Jumlah: ${jumlah}
+
+*METODE BAYAR:*
+${pembayaran}
+
+${paymentDetails}
+
+Terima kasih.`;
+
+      const encodedMessage = encodeURIComponent(message);
+      const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+
+      window.open(whatsappURL, '_blank');
+      closeOrderModal();
+    }
+    function toggleReviews() {
+      const extraReviews = document.querySelectorAll('.extra-review');
+      const btn = document.getElementById('showMoreReviews');
+      const isShowing = extraReviews[0].style.display !== 'none';
+
+      extraReviews.forEach(review => {
+        review.style.display = isShowing ? 'none' : 'block';
+        if (!isShowing) {
+          review.style.animation = 'fadeInUp 0.5s forwards';
+        }
+      });
+
+      if (!isShowing) {
+        btn.innerHTML = '<i class="fas fa-chevron-up"></i> Sembunyikan Ulasan';
+      } else {
+        btn.innerHTML = '<i class="fas fa-chevron-down"></i> Lihat Selengkapnya (18+ ulasan lainnya)';
+      }
+    }
+
+    // Add fadeIn animation
+    const style = document.createElement('style');
+    style.innerHTML = `
+      @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    `;
+    document.head.appendChild(style);
+  </script>
+</body>
+
+</html>
